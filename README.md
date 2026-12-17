@@ -2,6 +2,7 @@
 Agentic-Refund-Case-Study
 ## How to run:
 ### Commads:<br>
+pip install requirements.txt <br>
 set "LAB_BASE_URL=your_llm_api"<br>
 set "LAB_API_KEY=your_api_key"<br>
 
