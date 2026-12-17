@@ -1,0 +1,6 @@
+langchain>=1.0
+langgraph>=1.0
+langchain-openai
+pydantic>=2
+arize-phoenix-otel
+openinference-instrumentation-langchain
